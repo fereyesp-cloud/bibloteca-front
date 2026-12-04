@@ -2,7 +2,7 @@ import { Component, OnInit, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 import { Libro } from '../../models/libro.model';
-import { LibroService } from '../../services/LibroService';
+import { LibroService } from '../../services/libro.service';
 
 @Component({
   selector: 'app-libro-lista',
